@@ -1,0 +1,16 @@
+{
+  "name": "pact-contract-testing-framework",
+  "version": "1.0.0",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test",
+    "demo": "npm test"
+  },
+  "devDependencies": {
+    "@pact-foundation/pact": "^17.1.4"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
